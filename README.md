@@ -48,7 +48,9 @@ La app es un contador simple:
   - `+` para incrementar el valor.  
   - `-` para decrementar el valor.  
   - `Reset` para reiniciar el contador a cero.  
-- Al alcanzar el valor **10**, la app muestra un **mensaje de "Meta alcanzada"**.  
+- Al alcanzar el valor **10**, la app muestra un **mensaje de "Meta alcanzada"**.
+  
+![Demostración](demostración.gif)
 
 ## Conclusión y limitaciones
 - **Aprendizaje:**  
